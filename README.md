@@ -22,7 +22,8 @@ It still carries most of the grail's character: the canaries, warmth everywhere,
 |---|---|
 | `GRAIL-READ-ME-FIRST.md` | **The kernel: the grail itself.** The instructions your agent reads at the start of every chat. Its name is addressed to the agent, not to you. |
 | `GRAIL-REFERENCE-hamilton-0.4.3.md` | The grail's reference, as one file; the agent unpacks it at set-up. |
-| `make_backup.py`, `make_backup-RUN.md`, `draw.py`, `draw-INSTALL.md` | Optional tools: a backup, and the draw (see the guide). |
+| `make_backup.py`, `make_backup-RUN.md` | An optional backup tool (see the guide). |
+| `bundles-optional/` | **Optional modules, not part of the core**, one file each; fetch one only if you want it. First: `BUNDLE-draw.md` (see the guide). |
 | `TEST-USER-GUIDE.md` | **The guide for people -- start here** if you are setting up a grail. |
 | `README.md` | This page. |
 | `RELEASE-NOTES.md`, `LICENSE` | What changed in this release; the licence (GNU GPL v3 or later). |

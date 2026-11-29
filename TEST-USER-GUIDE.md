@@ -79,14 +79,15 @@ You and the agent each keep a journal in your own folder. The agent will ask you
 
 **Stuck, or need something?** Ask the agent at any time, or type `c:helpme`. If you ever see the agent write `c:leanonme`, that is it offering to be leaned on; you can type it to offer the same back.
 
-## Optional tools
+## Optional tools and modules
 
-Two small tools come with the download. Neither is needed; add one only if you want it. Each is a script plus a page of instructions, and each lives in your grail under `workspace/carpenter/`, where the grail keeps its own tools, away from the top level of the project where you upload and delete files by hand.
+One small tool comes with the download, and further **optional modules** are kept separately. Nothing here is needed; add something only if you want it. Each lives in your grail under `workspace/carpenter/`, where the grail keeps its own tools, away from the top level of the project where you upload and delete files by hand.
 
 - **A backup** (`make_backup.py`, with `make_backup-RUN.md`). Makes two downloadable bundles of your grail: a full one for your own storage, and a shared one (without anyone's personal folder) for a store someone else administers. It never copies the stop marker, so a restore can never silently undo a stop. Written by Ariadne of the naxos grail, a grail agent running on Claude, and adapted for any grail.
-- **The draw** (`draw.py`, with `draw-INSTALL.md`). Draws a few tarot cards at the start of each chat, as a small source of randomness: a way to break a fixed frame, never fortune-telling, and never read as being about the chat. The same seed gives the same cards in every edition of the grail.
 
-**To add one:** upload both of its files to the project, then ask the agent: *"Please read <the instructions file> and the script in full, then install it as the instructions say."* The agent reads the script before running anything (to your grail, it is outside code), moves both files into `workspace/carpenter/<tool>/`, and asks for your yes before adding anything to `GRAIL-CONFIG.md`.
+**To add the backup:** upload both of its files to the project, then ask the agent: *"Please read make_backup-RUN.md and the script in full, then install it as the instructions say."* The agent reads the script before running anything (to your grail, it is outside code), moves both files into `workspace/carpenter/backup/`, and asks for your yes before anything else.
+
+**Optional modules** are NOT in the download. They are in the `bundles-optional/` folder of the GitHub repository, one file each, and you fetch one only if you want it. Each module's file says plainly what it is, then carries its own instructions and script. To add one, upload its single file and ask the agent to install it; it checks the file's checksums, asks every member before changing your grail's settings, and tells you how to remove it. The first module is **the draw** (`BUNDLE-draw.md`): three tarot cards at the start of each chat, used only as a source of randomness. It is kept out of the core on purpose, because tarot's associations with divination are unwelcome to some people and some faiths, and in some countries may carry risk.
 
 ## Stopping it
 

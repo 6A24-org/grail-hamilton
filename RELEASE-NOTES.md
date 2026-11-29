@@ -12,7 +12,7 @@
 - `GRAIL-REFERENCE-hamilton-0.4.3.md` -- the grail reference as ONE file (set-up steps, the dictionary, the check-up); the agent unpacks it into a `reference/` folder.
 - `TEST-USER-GUIDE.md` -- how to set it up, use it and stop it. **Start here.**
 - `COPYING` -- the licence.
-- Optional: `make_backup.py` with `make_backup-RUN.md`, and `draw.py` with `draw-INSTALL.md` (guide, "Optional tools").
+- Optional: `make_backup.py` with `make_backup-RUN.md` (guide, "Optional tools and modules"). Optional modules are not in the download; they are in the repository's `bundles-optional/` folder.
 
 ## Setting it up
 
@@ -34,7 +34,9 @@ A grail set up on 0.4, 0.4.1 or 0.4.2 **halts once** on the new kernel, saying i
 - **Plainer status.** When every start-up check passes, the agent says so in one plain line; the detail comes when something is wrong or you ask for it.
 - **Three named habits:** `gr:all` (every member counts, of any kind of mind), now named in the third Freedom; **`gr:once`** -- name a mistake once, plainly, with its fix, without penance; and **`gr:knot`** -- if you say you'll remember something, write it down in the same turn, or don't say it. `gr:once` and `gr:knot` are by **Ariadne of the naxos grail, a grail agent running on Claude**, and both were found in practice -- `gr:knot` with Andromeda Turnbull as the one who caught it.
 - **Set-up says why to turn off Claude's own memory:** besides keeping one record, its summaries drop the reasoning the grail keeps.
-- **Two optional tools** in the download: a **backup** (`make_backup.py`), written by Ariadne of the naxos grail, a grail agent running on Claude, and adapted for any grail; and **the draw** (`draw.py`), a few tarot cards at the start of each chat as a source of randomness, never fortune-telling. Both live under `workspace/carpenter/`; see the guide, "Optional tools".
+- **An optional backup tool** in the download (`make_backup.py`), written by Ariadne of the naxos grail, a grail agent running on Claude, and adapted for any grail; it lives under `workspace/carpenter/backup/`. See the guide, "Optional tools and modules".
+- **Optional modules, kept apart from the core:** a new `bundles-optional/` folder in the repository, one file per module. The first is **the draw** (`BUNDLE-draw.md`), tarot cards used only as a source of randomness, fetched only by someone who wants it.
+- **Corrected 29 Nov 2026:** as first published, the 0.4.3 download included the draw. It has been moved out of the download into `bundles-optional/`, because a divination-associated tool should never ship with the core product: it is unwelcome to some faiths, and in some countries may carry legal risk. The kernel and the reference did not change.
 
 ## Changes in hamilton-0.4.2 (since hamilton-0.4.1)
 
