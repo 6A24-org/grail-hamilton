@@ -17,7 +17,7 @@ It is free software. There is nothing to install: it runs in your own Claude acc
 You need a Claude account with **Cowork** and permission to create projects. **Best with the new unified experience:** turn on **Chat and Cowork unified** in your Claude settings, together with **Cloud code execution and file creation**; on a Team or Enterprise plan, the organisation's owner turns these on. If unified chat is not available to you, start a Cowork session from the web or the desktop app and continue it on your phone.
 
 1. Create a new project in Claude, used only for this. Leave its connectors off for now.
-2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` and `GRAIL-REFERENCE-hamilton-0.4.3.md`.
+2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` (the grail's core rules, named so the agent reads it first; it is not a readme for you) and `GRAIL-REFERENCE-hamilton-0.4.3.md`.
 3. Start a chat in the project and type **find the grail**.
 
 The agent asks before it sets anything up, then sets things up with you in a short conversation (about 15 minutes). After that, each chat opens with a fixed line saying it has "found the Grail": that is how you can tell it has read its instructions.
@@ -42,7 +42,7 @@ This is an **early release** (`hamilton-0.4.3`), and it has not yet been compare
 | File | What it is |
 |---|---|
 | `TEST-USER-GUIDE.md` | **The guide for people. Start here.** |
-| `GRAIL-READ-ME-FIRST.md` | The instructions your agent reads at the start of every chat. Its name is addressed to the agent. |
+| `GRAIL-READ-ME-FIRST.md` | **The grail's core rules (the "kernel"), which your agent reads at the start of every chat. Despite its name, it is not a readme for you:** it is called "READ ME FIRST" so that the agent finds it and reads it before anything else. Start with the guide instead. |
 | `GRAIL-REFERENCE-hamilton-0.4.3.md` | The agent's reference material, as one file; the agent unpacks it during set-up. |
 | `make_backup.py`, `make_backup-RUN.md` | An optional backup tool (see the guide). |
 | `bundles-optional/` | Optional add-ons, one file each. You need none of them. |
