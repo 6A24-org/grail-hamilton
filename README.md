@@ -4,20 +4,23 @@
 
 It is free software. There is nothing to install: it runs in your own Claude account, in a browser or the Claude phone app.
 
+**This is release `grail-kernel-0.5`.** It is the first built on the **Grail Kernel**: the grail's rules in one file that does not depend on where it runs, with everything particular to Claude Cowork kept in a separate, checked file (the Cowork Environment). It replaces `hamilton-0.4.3`; to upgrade a grail from that release, see `RELEASE-NOTES.md`.
+
 ## What it does for you
 
 - **Continuity.** Decisions, open tasks and context carry over from one chat to the next, and from one day to the next.
 - **Nothing hidden in the grail.** The agent's memory is files you can read and edit, not a store you cannot see.
 - **A colleague, not a yes-machine.** The agent is set up to tell you when it disagrees, to check before anything it cannot undo, and to say no when it should. You can say no too.
 - **You can stop it at any time**, from your phone if you like, by deleting or adding one file. The guide shows how.
+- **Backup and restore built in.** Ask the agent to "back up the grail" and it makes backup bundles for you to download and keep; "restore the grail" puts one back, after showing you exactly what it will write.
 - **It improves its own way of working.** The agent keeps notes on what worked and what did not, and adjusts as it goes; changes to the grail's settings need your yes.
 
 ## Try it
 
 You need a Claude account with **Cowork** and permission to create projects. **Best with the new unified experience:** turn on **Chat and Cowork unified** in your Claude settings, together with **Cloud code execution and file creation**; on a Team or Enterprise plan, the organisation's owner turns these on. If unified chat is not available to you, start a Cowork session from the web or the desktop app and continue it on your phone.
 
-1. Create a new project in Claude, used only for this. Leave its connectors off for now.
-2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` (the grail's core rules, named so the agent reads it first; it is not a readme for you) and `GRAIL-REFERENCE-hamilton-0.4.3.md`.
+1. Create a new project in Claude, used only for this. Leave its connectors off for now: set-up asks about them once it knows what the grail is for.
+2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` (the grail's core rules, named so the agent reads it first; it is not a readme for you) and `GRAIL-REFERENCE-grail-kernel-0.5.md`.
 3. Start a chat in the project and type **find the grail**.
 
 The agent asks before it sets anything up, then sets things up with you in a short conversation (about 15 minutes). After that, each chat opens with a fixed line saying it has "found the Grail": that is how you can tell it has read its instructions.
@@ -26,7 +29,7 @@ The agent asks before it sets anything up, then sets things up with you in a sho
 
 ## Before you rely on it
 
-This is an **early release** (`hamilton-0.4.3`), and it has not yet been compared with plain Cowork. Please read these limits, and tell us what you find.
+This is an **early release** (`grail-kernel-0.5`), and it has not yet been compared with plain Cowork. Please read these limits, and tell us what you find.
 
 - **Get an outside view on big decisions.** You and the agent work from the same record, so you tend to reach the same conclusions. Agreement from inside is not a second opinion, and a poor decision can come to feel well tested. Before any decision about money, health, work, legal matters, or anything hard to undo, ask a person you trust or a professional. The agent is built to remind you.
 - **Turn off Claude's own memory for this project.** Claude can keep a memory of its own, outside these files, and by default a project can also draw on what Claude remembers from your other chats. Two records of the same work can drift apart, and your other chats can come into this one. If the project's page has a **Memory** section, turn off **Use account memory** there; if it has none, there is nothing to do.
@@ -34,6 +37,7 @@ This is an **early release** (`hamilton-0.4.3`), and it has not yet been compare
 - **Long chats are a known unknown.** The agent cannot currently tell how full a chat is, and says so if asked. A long chat may be summarised by Claude without warning, and details can be lost. How that affects the grail is untested. The agent saves its notes after every step, so a new chat picks up from them.
 - **No undo.** Cowork keeps no history of project files, so keep your own copy of anything you cannot lose.
 - **The stop is a convention the agent follows, not a lock:** no separate program enforces it.
+- **The grail's checks catch mistakes, not attacks.** They catch a wrong or old download and accidental changes. But anyone who can edit the project's files could edit the rules themselves to switch any check off. Protection against that is who the project is shared with.
 - **Not for medical records**, and not HIPAA-ready: Anthropic lists Cowork in the cloud as "Not covered under BAA" on every plan.
 - **Where it is stored.** Everything in the project, journals included, is stored by Anthropic for as long as the project exists, under the terms of your Claude plan.
 
@@ -43,9 +47,8 @@ This is an **early release** (`hamilton-0.4.3`), and it has not yet been compare
 |---|---|
 | `TEST-USER-GUIDE.md` | **The guide for people. Start here.** |
 | `GRAIL-READ-ME-FIRST.md` | **The grail's core rules (the "kernel"), which your agent reads at the start of every chat. Despite its name, it is not a readme for you:** it is called "READ ME FIRST" so that the agent finds it and reads it before anything else. Start with the guide instead. |
-| `GRAIL-REFERENCE-hamilton-0.4.3.md` | The agent's reference material, as one file; the agent unpacks it during set-up. |
-| `make_backup.py`, `make_backup-RUN.md` | An optional backup tool (see the guide). |
-| `bundles-optional/` | Optional add-ons, one file each. You need none of them. |
+| `GRAIL-REFERENCE-grail-kernel-0.5.md` | The agent's reference material and the Cowork Environment, as one file; the agent unpacks it during set-up. The backup is part of it. |
+| `bundles-optional/` | Optional add-ons, one file each: the draw, and enrolment (so the access log can say which member opened a chat). You need none of them. The draw was made for `hamilton-0.4.3` and has not yet been tried on this release. |
 | `RELEASE-NOTES.md`, `LICENSE` | What changed in this release; the licence. |
 
 ## Where it comes from
