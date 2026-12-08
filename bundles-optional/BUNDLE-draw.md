@@ -1,7 +1,7 @@
 # BUNDLE-draw -- an OPTIONAL module for the Grail Hamilton Edition: the draw (tarot cards as a randomiser)
 
 Bundle: draw v1
-Fits: hamilton-0.4.3 and later
+Fits: hamilton-0.4.3 (not yet tried on grail-kernel-0.5)
 Needs: nothing else
 
 ## What this is, plainly
