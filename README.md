@@ -1,6 +1,6 @@
 # Hamilton: a shared, lasting workspace for you and Claude
 
-**Every new Claude chat starts from nothing.** Hamilton changes that. It turns a Claude project into a **grail** -- our name for a shared workspace that a person and an AI agent keep together -- made of a small set of plain files: what the agent should remember, the agreements the two of you work by, and a dated record of what was done and why. The agent reads them at the start of every chat, so it picks up where you left off. Because they are ordinary files in your project, you can open, read and correct everything it knows.
+**Hamilton makes every new Claude chat a continuation of a shared working relationship with a peer that learns, via a record you and the agent can both read and correct.** It turns a Claude project into a **grail** -- our name for a shared workspace that a person and an AI agent keep together -- made of a small set of plain files: what the agent should remember, the agreements the two of you work by, and a dated record of what was done and why. The agent reads them at the start of every chat, so it picks up where you left off. Because they are ordinary files in your project, you can open, read and correct everything it knows.
 
 It is free software. There is nothing to install: it runs in your own Claude account, in a browser or the Claude phone app.
 
