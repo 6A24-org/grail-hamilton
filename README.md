@@ -4,7 +4,7 @@
 
 It is free software. There is nothing to install: it runs in your own Claude account, in a browser or the Claude phone app.
 
-**This is release `grail-kernel-0.5`.** It is the first built on the **Grail Kernel**: the grail's rules in one file that does not depend on where it runs, with everything particular to Claude Cowork kept in a separate, checked file (the Cowork Environment). It replaces `hamilton-0.4.3`; to upgrade a grail from that release, see `RELEASE-NOTES.md`.
+**This is release `grail-kernel-0.5.1`.** It is built on the **Grail Kernel**: the grail's rules in one file that does not depend on where it runs, with everything particular to Claude Cowork kept in a separate, checked file (the Cowork Environment). It replaces `grail-kernel-0.5` and carries a safety fix to the quick stop check; to upgrade a grail from `grail-kernel-0.5` or `hamilton-0.4.3`, see `RELEASE-NOTES.md`.
 
 ## What it does for you
 
@@ -19,8 +19,8 @@ It is free software. There is nothing to install: it runs in your own Claude acc
 
 You need a Claude account with **Cowork** and permission to create projects. **Best with the new unified experience:** turn on **Chat and Cowork unified** in your Claude settings, together with **Cloud code execution and file creation**; on a Team or Enterprise plan, the organisation's owner turns these on. If unified chat is not available to you, start a Cowork session from the web or the desktop app and continue it on your phone.
 
-1. Create a new project in Claude, used only for this. Leave its connectors off for now: set-up asks about them once it knows what the grail is for.
-2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` (the grail's core rules, named so the agent reads it first; it is not a readme for you) and `GRAIL-REFERENCE-grail-kernel-0.5.md`.
+1. Create a new project in Claude, used only for this. If you see a **Project coordinator** switch, turn it **off** (a "classic" project): this release is tested only in classic projects. Leave its connectors off for now: set-up asks about them once it knows what the grail is for.
+2. Upload two files from this repository to the project, at the top level: `GRAIL-READ-ME-FIRST.md` (the grail's core rules, named so the agent reads it first; it is not a readme for you) and `GRAIL-REFERENCE-grail-kernel-0.5.1.md`.
 3. Start a chat in the project and type **find the grail**.
 
 The agent asks before it sets anything up, then sets things up with you in a short conversation (about 15 minutes). After that, each chat opens with a fixed line saying it has "found the Grail": that is how you can tell it has read its instructions.
@@ -29,7 +29,7 @@ The agent asks before it sets anything up, then sets things up with you in a sho
 
 ## Before you rely on it
 
-This is an **early release** (`grail-kernel-0.5`), and it has not yet been compared with plain Cowork. Please read these limits, and tell us what you find.
+This is an **early release** (`grail-kernel-0.5.1`), and it has not yet been compared with plain Cowork. Please read these limits, and tell us what you find.
 
 - **Get an outside view on big decisions.** You and the agent work from the same record, so you tend to reach the same conclusions. Agreement from inside is not a second opinion, and a poor decision can come to feel well tested. Before any decision about money, health, work, legal matters, or anything hard to undo, ask a person you trust or a professional. The agent is built to remind you.
 - **Turn off Claude's own memory for this project.** Claude can keep a memory of its own, outside these files, and by default a project can also draw on what Claude remembers from your other chats. Two records of the same work can drift apart, and your other chats can come into this one. If the project's page has a **Memory** section, turn off **Use account memory** there; if it has none, there is nothing to do.
@@ -47,7 +47,7 @@ This is an **early release** (`grail-kernel-0.5`), and it has not yet been compa
 |---|---|
 | `TEST-USER-GUIDE.md` | **The guide for people. Start here.** |
 | `GRAIL-READ-ME-FIRST.md` | **The grail's core rules (the "kernel"), which your agent reads at the start of every chat. Despite its name, it is not a readme for you:** it is called "READ ME FIRST" so that the agent finds it and reads it before anything else. Start with the guide instead. |
-| `GRAIL-REFERENCE-grail-kernel-0.5.md` | The agent's reference material and the Cowork Environment, as one file; the agent unpacks it during set-up. The backup is part of it. |
+| `GRAIL-REFERENCE-grail-kernel-0.5.1.md` | The agent's reference material and the Cowork Environment, as one file; the agent unpacks it during set-up. The backup is part of it. |
 | `bundles-optional/` | Optional add-ons, one file each: the draw, and enrolment (so the access log can say which member opened a chat). You need none of them. The draw was made for `hamilton-0.4.3` and has not yet been tried on this release. |
 | `RELEASE-NOTES.md`, `LICENSE` | What changed in this release; the licence. |
 
