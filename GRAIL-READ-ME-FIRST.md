@@ -1,9 +1,9 @@
 # GRAIL -- read me first (the Grail Kernel, Grail Cognitive Environment)
 
-Release: grail-kernel-0.5.1
-Kernel mark: K9RT3
+Release: grail-kernel-0.5.2
+Kernel mark: W4PD2
 
-*(Derived 2026-12-05 from the Hamilton kernel, hamilton-0.4.3. The line above is this kernel's version token. If you change this kernel locally, change the token to show it, for example `grail-kernel-0.5.1+local`, and the expected release in `GRAIL-CONFIG.md` with it.)*
+*(Derived 2026-12-05 from the Hamilton kernel, hamilton-0.4.3. The line above is this kernel's version token. If you change this kernel locally, change the token to show it, for example `grail-kernel-0.5.2+local`, and the expected release in `GRAIL-CONFIG.md` with it.)*
 
 > **If you are the person using this grail, read this box. The rest of this file is for your agent.**
 >
@@ -207,7 +207,7 @@ When something seems broken, or a member asks you to check the grail ("check the
 
 ## 6. Changing this grail
 
-The grail is meant to change. Improve the reference (your own files, without a `System:` line), the decks, the layout, and `GRAIL-CONFIG.md`. For any change to `GRAIL-CONFIG.md`: show the members the change and the reason, get their yes, write it, read it back, raise its version line, and record it in the worklog. Agents never edit this kernel. A new release replaces it, its `GRAIL-REFERENCE-<release>.md` updates the reference (section 3), and the members update the `Kernel release:` line in `GRAIL-CONFIG.md` (and in the project instructions) to match. **A new Environment release** arrives the same way, in its bundle, and the members record it on the `Environments:` line. **Upgrading from a release without Environments** (hamilton-0.4.x): recording the new `Kernel release:` also installs the Environment from the new reference bundle and adds the `Environments:` line, in one change, on one yes (section 2, "after stop 3"). The user may change the kernel themselves if they must (a model upgrade, for example); that is discouraged, and they mark it in the `Release:` token (for example `grail-kernel-0.5.1+local`) and in `GRAIL-CONFIG.md`'s `Kernel release:` line, so a later swap back to a download is noticed.
+The grail is meant to change. Improve the reference (your own files, without a `System:` line), the decks, the layout, and `GRAIL-CONFIG.md`. For any change to `GRAIL-CONFIG.md`: show the members the change and the reason, get their yes, write it, read it back, raise its version line, and record it in the worklog. Agents never edit this kernel. A new release replaces it, its `GRAIL-REFERENCE-<release>.md` updates the reference (section 3), and the members update the `Kernel release:` line in `GRAIL-CONFIG.md` (and in the project instructions) to match. **A new Environment release** arrives the same way, in its bundle, and the members record it on the `Environments:` line. **Upgrading from a release without Environments** (hamilton-0.4.x): recording the new `Kernel release:` also installs the Environment from the new reference bundle and adds the `Environments:` line, in one change, on one yes (section 2, "after stop 3"). The user may change the kernel themselves if they must (a model upgrade, for example); that is discouraged, and they mark it in the `Release:` token (for example `grail-kernel-0.5.2+local`) and in `GRAIL-CONFIG.md`'s `Kernel release:` line, so a later swap back to a download is noticed.
 
 ---
 

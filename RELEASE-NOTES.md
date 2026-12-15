@@ -1,4 +1,4 @@
-# Grail Kernel 0.5.1 for Claude Cowork -- release grail-kernel-0.5.1, Cowork Environment cowork-0.5.1 (early release)
+# Grail Kernel 0.5.2 for Claude Cowork -- release grail-kernel-0.5.2, Cowork Environment cowork-0.5.2 (early release)
 
 **What it is.** A grail for a Claude project, in Chat or Cowork: a set of notes and working methods that you and a Claude agent keep together, as partners. The agent picks up where you left off, keeps its own memory and journal, tells you when it disagrees, and can be stopped from your phone. This release is the **Grail Kernel**: the grail's rules in one file that does not depend on where it runs, with everything particular to Claude Cowork kept in a separate, checked **Cowork Environment** file.
 
@@ -7,7 +7,7 @@
 ## In the download
 
 - `GRAIL-READ-ME-FIRST.md` -- the **kernel**: the grail's core instructions, read by the agent in every chat.
-- `GRAIL-REFERENCE-grail-kernel-0.5.1.md` -- the grail reference AND the Cowork Environment as ONE file (set-up steps, the dictionary, the check-up, the backup, and how the grail works on Cowork); the agent unpacks it into `reference/` and `environments/`.
+- `GRAIL-REFERENCE-grail-kernel-0.5.2.md` -- the grail reference AND the Cowork Environment as ONE file (set-up steps, the dictionary, the check-up, the backup, and how the grail works on Cowork); the agent unpacks it into `reference/` and `environments/`.
 - `TEST-USER-GUIDE.md` -- how to set it up, use it and stop it. **Start here.**
 - `COPYING` -- the licence.
 
@@ -15,11 +15,15 @@
 
 Follow `TEST-USER-GUIDE.md`. In short: make a new Claude project, add the kernel and the reference file to it (two files, both at the top level), say "find the grail", and paste the short text the agent gives you into the project's instructions.
 
-## Upgrading from grail-kernel-0.5 or hamilton-0.4.x
+## Upgrading from grail-kernel-0.5.1, grail-kernel-0.5 or hamilton-0.4.x
 
-Replace the kernel and add the new reference file, as before (`TEST-USER-GUIDE.md`, "Upgrading from an earlier release"). The grail halts once, naming the two versions. Ask the agent to record the new release; it first offers to read the new kernel and reference in full and tells you anything that changes what you agreed. Then, on your yes, it unpacks the new reference and installs the Cowork Environment `cowork-0.5.1`: from 0.4.x it adds the line `Environments: cowork cowork-0.5.1` to `GRAIL-CONFIG.md`, and from 0.5 it changes that line from `cowork-0.5`. Your grail's address does not change. Then re-paste the project instructions it gives you.
+Replace the kernel and add the new reference file, as before (`TEST-USER-GUIDE.md`, "Upgrading from an earlier release"). The grail halts once, naming the two versions. Ask the agent to record the new release; it first offers to read the new kernel and reference in full and tells you anything that changes what you agreed. Then, on your yes, it unpacks the new reference and installs the Cowork Environment `cowork-0.5.2`: from 0.4.x it adds the line `Environments: cowork cowork-0.5.2` to `GRAIL-CONFIG.md`, and from 0.5 or 0.5.1 it changes that line from `cowork-0.5` or `cowork-0.5.1`. Your grail's address does not change. Then re-paste the project instructions it gives you.
 
-## Changes since grail-kernel-0.5
+## Changes since grail-kernel-0.5.1
+
+- **A faster start to every chat.** In 0.5.1, when the project did not give the agent a checksum for the Cowork Environment, the agent copied out the whole file by hand to check it -- about 40 seconds of every wake, and it looked as if the agent had frozen. Now it uses the project's own checksum where there is one, and otherwise the shell's copy of the project when that copy is fresh (its own time within 10 seconds of the clock, and no uploaded file named like the Environment); copying the file out is only the last resort. The copy may confirm a match but never clears a mismatch, so the check still fails safe. Found in use by one of the grail's agents.
+
+## Changes in grail-kernel-0.5.1
 
 - **The quick stop re-check is no longer fooled by a lookalike name that is there when a chat starts.** The project's read-only copy folds folders into file names (`/` becomes `_`), so a file you uploaded named `_GRAIL-STOP-IF-MISSING.md` would look exactly like the stop marker there. The grail now halts on such a file at the start of a chat ("a stray stop marker found; delete it"), and the quick re-check is used only when no file could be confused this way. One added during a chat is caught when the next chat starts: the checks catch mistakes, not attacks. **A safety fix.**
 - **Checksums go through the project, not the copy.** The Environment's checksum is now always taken from the project itself; the copy, which can lag behind, may only confirm a match, never clear a mismatch.
